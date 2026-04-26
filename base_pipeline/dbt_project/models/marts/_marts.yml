@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: daily_revenue
+    description: "Total revenue per day — feeds the executive revenue chart"
+    columns:
+      - name: trip_date
+      - name: revenue
+      - name: trip_count
+  - name: revenue_by_zone
+    description: "Revenue per pickup location — feeds the operations zone leaderboard"
+    columns:
+      - name: pickup_location_id
+      - name: revenue
+  - name: trip_counts_by_hour
+    description: "Trip volume per hour of day — feeds the hourly demand chart"
+    columns:
+      - name: pickup_hour
+      - name: trip_count

@@ -1,0 +1,8 @@
+taxi_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('TAXI_WAREHOUSE_PATH', '../../debugger/state/warehouse.duckdb') }}"
+      threads: 4
+      external_root: "{{ env_var('TAXI_DBT_EXTERNAL_ROOT', '../data/output') }}"

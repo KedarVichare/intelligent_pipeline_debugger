@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: taxi
+    schema: main
+    description: "Yellow Taxi trips loaded by the orchestrator into raw_trips"
+    tables:
+      - name: raw_trips
+        description: "Latest batch of yellow-taxi trips from base_pipeline.runner"
+        columns:
+          - name: tpep_pickup_datetime
+            description: "Trip pickup timestamp"
+          - name: tpep_dropoff_datetime
+            description: "Trip dropoff timestamp"
+          - name: passenger_count
+          - name: trip_distance
+          - name: PULocationID
+          - name: DOLocationID
+          - name: fare_amount
+          - name: total_amount

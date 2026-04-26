@@ -1,0 +1,17 @@
+name: 'taxi_pipeline'
+version: '1.0.0'
+config-version: 2
+
+profile: 'taxi_pipeline'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  taxi_pipeline:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

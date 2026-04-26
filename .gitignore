@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+venv/
+.venv-airflow/
+
+# Environment variables
+.env
+.env.local
+
+# Archive and backup files
+Archive.zip
+*.zip
+*.tar.gz
+
+# Airflow
+.airflow/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data directories
+base_pipeline/data/raw/
+base_pipeline/data/clean/
+base_pipeline/data/corrupted/
+base_pipeline/data/output/
+
+# dbt
+base_pipeline/dbt_project/target/
+base_pipeline/dbt_project/dbt_packages/
+base_pipeline/dbt_project/logs/
+
+# Debugger state
+debugger/state/
+
+# Database and serialization
+*.duckdb
+*.duckdb.wal
+*.joblib
+
+# Streamlit
+.streamlit/secrets.toml
